@@ -12,13 +12,15 @@ if [ "$(uname)" = "Darwin" ]; then
 
 echo '############### Configuring Alacritty  ####################'
 mkdir -p ~/.config/alacritty/
-  ln -s ~/.dotfiles/alacritty/alacritty-mac.toml ~/.config/alacitty/alacritty.toml
+  ln -s ~/.dotfiles/alacritty/alacritty-mac.toml ~/.config/alacritty/alacritty.toml
 else
-  ln -s ~/.dotfiles/alacritty/.alacritty.toml ~/.config/alacitty/alacritty.toml
+  ln -s ~/.dotfiles/alacritty/.alacritty.toml ~/.config/alacritty/alacritty.toml
 fi
 echo '############### Installing Oh-My-Fish ####################'
+brew install fish
 curl https://raw.githubusercontent.com/oh-my-fish/oh-my-fish/master/bin/install | fish
 omf install
 omf install agnoster
 omf install balias
 omf install asdf
+brew uninstall --cask font-inconsolata-nerd-font

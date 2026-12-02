@@ -34,6 +34,9 @@ balias w     'cd ~/projects'
 balias fe    'cd ~/projects/rillet-frontend/'
 balias be    'cd ~/projects/rillet-backend/'
 
+#phone mirroing
+balias phone 'scrcpy -K --tcpip=192.168.0.34 --max-size=1024'
+
 # unix
 #balias clip  'xclip -sel clip'
 
@@ -41,6 +44,7 @@ balias be    'cd ~/projects/rillet-backend/'
 
 #status --is-interactive; and source (jenv init -|psub)
 status --is-interactive
-#phone mirroing
-balias phone 'scrcpy -K --tcpip=192.168.0.34 --max-size=1024'
-set -Ux GPG_TTY (tty)
+
+# bun
+set --export BUN_INSTALL "$HOME/.bun"
+set --export PATH $BUN_INSTALL/bin $PATH
